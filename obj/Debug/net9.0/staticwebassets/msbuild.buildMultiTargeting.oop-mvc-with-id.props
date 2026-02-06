@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/oop-mvc-with-id.props" />
+</Project>
